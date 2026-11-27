@@ -1,0 +1,9 @@
+negatives,signal,AUROC,AUROC_ci,threshold@5%FRR,negatives caught (%)
+off-doc,bm25_top,0.989,"[0.987, 0.992]",9.127,96.3
+off-doc,bm25_margin,0.867,"[0.859, 0.876]",0.263,39.6
+off-doc,idf_coverage,0.991,"[0.990, 0.993]",0.429,96.5
+off-doc,dense_top,0.804,"[0.792, 0.813]",0.597,21.1
+adversarial,bm25_top,0.57,"[0.556, 0.583]",9.127,8.0
+adversarial,bm25_margin,0.515,"[0.502, 0.529]",0.263,4.5
+adversarial,idf_coverage,0.534,"[0.521, 0.545]",0.429,7.5
+adversarial,dense_top,0.535,"[0.520, 0.548]",0.597,6.1

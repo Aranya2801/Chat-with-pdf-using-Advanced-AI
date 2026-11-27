@@ -1,0 +1,9 @@
+layout,method,paragraphs intact (%),intact,total
+squad_pdf,get_text (stream order),86.5,1041,1204
+squad_pdf,get_text(sort=True),86.5,1041,1204
+squad_pdf,"ours, no column ordering",98.8,1189,1204
+squad_pdf,ours,98.8,1189,1204
+squad_pdf_2col,get_text (stream order),83.2,1002,1204
+squad_pdf_2col,get_text(sort=True),2.7,33,1204
+squad_pdf_2col,"ours, no column ordering",72.7,875,1204
+squad_pdf_2col,ours,98.8,1189,1204

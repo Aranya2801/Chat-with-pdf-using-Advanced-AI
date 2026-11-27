@@ -1,0 +1,6 @@
+{
+  "embedder": "glove:data/glove100.gz",
+  "reranker": null,
+  "questions": 5928,
+  "root": "data/squad_pdf"
+}
