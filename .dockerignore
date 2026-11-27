@@ -1,0 +1,10 @@
+.git
+.venv
+venv
+data
+.cache
+logs
+results/per_question
+__pycache__
+*.pyc
+.env

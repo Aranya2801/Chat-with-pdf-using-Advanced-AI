@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+ruff>=0.6
+reportlab>=4.0   # test fixtures + the SQuAD-PDF builder
+matplotlib>=3.8  # eval/analyze.py

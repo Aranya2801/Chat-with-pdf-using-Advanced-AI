@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      # tests don't need torch/sentence-transformers, so skip them to keep CI fast
+      - run: pip install streamlit pymupdf numpy scipy pandas requests python-dotenv openai pytest ruff reportlab matplotlib
+      - run: ruff check .
+      - run: pytest -q
